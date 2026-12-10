@@ -1,6 +1,6 @@
-# Reproducibility package: Benchmark to Bedside meta-analysis
+# Reproducibility code: Benchmark to Bedside meta-analysis
 
-This package reproduces every meta-analysis result in the manuscript and
+This code reproduces every meta-analysis result in the manuscript and
 supplementary material (Tables 2-3, Figures 5-6, Supplementary Tables S5-S7
 and Figure S1).
 
